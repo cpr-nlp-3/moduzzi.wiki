@@ -1,4 +1,4 @@
-# [nlp-3](https://github.com/cpr-nlp-3/nlp-3/wiki)
+# [moduzzi](https://github.com/cpr-nlp-3/moduzzi/wiki)
 
 ## 🎯 프로젝트 규칙
 
@@ -11,4 +11,5 @@
 
 ## 📚 회의록
 
-- [📝 01/23](01-23)
+- [📝 01/23](01월-23일)
+- [🖥️ 01/26](01월-26일)
